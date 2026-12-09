@@ -1,6 +1,6 @@
 id=runsvdir
 name=Runsvdir Service Supervisor
-version=v2.0.3
-versionCode=203
+version=v2.0.4
+versionCode=204
 author=sorubedo
 description=Minimal runit service supervision for Android. Installs upstream runit tools and starts runsvdir at boot.
